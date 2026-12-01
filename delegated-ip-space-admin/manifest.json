@@ -1,0 +1,159 @@
+{
+  "demo": "delegated-ip-space-admin",
+  "title": "Give a branch its own network and nothing else",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": {
+    "text": "Get my Micetro demo",
+    "url": "https://bluecatnetworks.com/products/micetro"
+  },
+  "prompt": "Product: BlueCat. Demo: \"Give a branch its own network and nothing else\".\nStart with one welcome step whose title is exactly \"Give a branch its own network and nothing else\" and whose text is exactly: Watch BlueCat Micetro hand one branch network to its IT lead with a role that applies to that network only, check what the role allows, and then sign in as the branch lead.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n14 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each numbered tooltip EXACTLY as written; do not rewrite, shorten or merge it. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\n1. Branch Office is one network in the address plan. Central IT wants to hand it to the branch lead and keep the rest closed. Start from its row menu.\n2. Today the branch inherits its access from the parent network, so every role that reaches the parent reaches the branch. Close this for now and build a role for the branch first.\n3. A Specific role applies only to the objects it is placed on. This one will go on the branch network and nowhere else, and its description says what it is for. Next, choose what the role can do.\n4. Just what a branch lead needs: see the network, edit it and its addresses, and read its history. No delete, no subnet creation, no change to who has access. Next, choose who gets the role.\n5. Dana Ortiz, the branch IT lead, gets the role. Pick her from the user list.\n6. The role exists. Now give the branch its own access list: untick Inherit access from parent network.\n7. The branch now has its own list of who has access. Close it to the roles that should not reach it, starting with Administrators: open its row menu.\n8. Exclude closes the branch to this General role. Choose Exclude.\n9. Each General role is now excluded from the branch. Next, choose the one Specific role that is allowed in.\n10. The branch is closed to the General roles and open to one Specific role. Save the change.\n11. Checked before Dana signs in: on Branch Office she can view the network, read its history and edit its properties and addresses. Close this and sign in as Dana.\n12. The role is in place and the range is handed over. Now sign in as Dana Ortiz, who runs the Branch Office network, with a login of their own.\n13. Dana signs in with a login of their own and sees the Branch Office network. Expand it to see its networks.\n14. Dana can open and edit the networks in the branch. Close this without saving. Delegate the network, not the address plan. The branch lead gets their own range and nothing more.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "hover-branch-row",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "98a1aa3f41b1db0f8c80420fae47fecac88a211246d8d24bd18f7585aadcc97c",
+      "callout": "Branch Office is one network in the address plan. Central IT wants to hand it to the branch lead and keep the rest closed. Start from its row menu."
+    },
+    {
+      "n": 2,
+      "stepId": "open-manage-access",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "04c713164b1790f20d0cb6082d33f6007c460b400238a8ac063a4034b5b73677",
+      "callout": "Today the branch inherits its access from the parent network, so every role that reaches the parent reaches the branch. Close this for now and build a role for the branch first."
+    },
+    {
+      "n": 3,
+      "stepId": "type-role-description",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b8d852bca1aec8785815d7f87b61380eab7b591ae38dd5bd990c955a0accb1bb",
+      "callout": "A Specific role applies only to the objects it is placed on. This one will go on the branch network and nowhere else, and its description says what it is for. Next, choose what the role can do."
+    },
+    {
+      "n": 4,
+      "stepId": "tick-range-history",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "4659e4360e211d3a2804076c7ab954ff8e3979e0ad08117fc684d7fce66fd982",
+      "callout": "Just what a branch lead needs: see the network, edit it and its addresses, and read its history. No delete, no subnet creation, no change to who has access. Next, choose who gets the role."
+    },
+    {
+      "n": 5,
+      "stepId": "open-user-list",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "3b2675b3c4e945884895a84a5af993ea01d61a7bd6b4e7c61f824e1611cd22e6",
+      "callout": "Dana Ortiz, the branch IT lead, gets the role. Pick her from the user list."
+    },
+    {
+      "n": 6,
+      "stepId": "reopen-manage-access",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "04c713164b1790f20d0cb6082d33f6007c460b400238a8ac063a4034b5b73677",
+      "callout": "The role exists. Now give the branch its own access list: untick Inherit access from parent network."
+    },
+    {
+      "n": 7,
+      "stepId": "hover-administrators-row",
+      "file": "step-07.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-07.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b7e7872b48b781ee0e6ef2a52393f2be18de67b226a6c76a0d7b0b82ade6402d",
+      "callout": "The branch now has its own list of who has access. Close it to the roles that should not reach it, starting with Administrators: open its row menu."
+    },
+    {
+      "n": 8,
+      "stepId": "exclude-administrators-menu",
+      "file": "step-08.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-08.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "bd54b3d888fcdb218150a5b07c2c915a5305d2a4536a9b8fada5e3bd0a3c604e",
+      "callout": "Exclude closes the branch to this General role. Choose Exclude."
+    },
+    {
+      "n": 9,
+      "stepId": "open-specific-list",
+      "file": "step-09.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-09.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "ea0e6945ef587fd146860692c29de42e35f07ba3cb5c0a6a1652e7b10c4f30a0",
+      "callout": "Each General role is now excluded from the branch. Next, choose the one Specific role that is allowed in."
+    },
+    {
+      "n": 10,
+      "stepId": "add-specific-role",
+      "file": "step-10.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-10.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b124c8395c65ac675b8e00be1c71558c61301c01db6c8e8d86953a69687068de",
+      "callout": "The branch is closed to the General roles and open to one Specific role. Save the change."
+    },
+    {
+      "n": 11,
+      "stepId": "pick-branch",
+      "file": "step-11.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-11.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "e79fd95daee02544b7f8d3b88186e4c70114674e426181528aff35a5376cb019",
+      "callout": "Checked before Dana signs in: on Branch Office she can view the network, read its history and edit its properties and addresses. Close this and sign in as Dana."
+    },
+    {
+      "n": 12,
+      "stepId": "switch-dana",
+      "file": "step-12.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-12.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "89e743299cc2ad6040ec55d216722cb378467344559ada4eb6139c1b9452a46e",
+      "callout": "The role is in place and the range is handed over. Now sign in as Dana Ortiz, who runs the Branch Office network, with a login of their own."
+    },
+    {
+      "n": 13,
+      "stepId": "dana-open-ipam",
+      "file": "step-13.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-13.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "d1e0b61c8d0536838073d25febefaa3f627dc17a5dcc34a84e8156f8d1c0a4c1",
+      "callout": "Dana signs in with a login of their own and sees the Branch Office network. Expand it to see its networks."
+    },
+    {
+      "n": 14,
+      "stepId": "dana-open-edit-properties",
+      "file": "step-14.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-14.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "65ed2c704b09f4cd521266a8e29fee84753999c292217f716724201f22f55c78",
+      "callout": "Dana can open and edit the networks in the branch. Close this without saving."
+    }
+  ],
+  "closing": {
+    "n": 15,
+    "stepId": "dana-open-edit-properties",
+    "file": "step-14.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/delegated-ip-space-admin/step-14.png",
+    "sha256": "65ed2c704b09f4cd521266a8e29fee84753999c292217f716724201f22f55c78"
+  }
+}
