@@ -67,12 +67,12 @@
     },
     {
       "n": 7,
-      "stepId": "open-type",
+      "stepId": "show-dns-record",
       "file": "step-07.png",
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/central-audit-trail/step-07.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "6559835b7e5d43dbc7323486d16776e2571dcdd398db2078363ae6a6c6420c56",
+      "sha256": "64093b39b02ebf9a374c03eef6bbeb35b796a79be6c5ebb43165ad591293042c",
       "callout": "Choose DNS record."
     },
     {
