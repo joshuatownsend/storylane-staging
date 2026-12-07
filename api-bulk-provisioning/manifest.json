@@ -1,0 +1,76 @@
+{
+  "demo": "api-bulk-provisioning",
+  "title": "API-based bulk DNS and IP provisioning",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": null,
+  "prompt": "Product: BlueCat. Demo: \"API-based bulk DNS and IP provisioning\".\nStart with one welcome step whose title is exactly \"Provision a whole branch with one playbook\" and whose text is exactly: Watch an Ansible playbook ask BlueCat Micetro for five free addresses and create all five DNS records in one call, with no one typing a name or an address.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n6 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each image's tooltip EXACTLY as written; do not rewrite, shorten or merge it. The \"Image N tooltip:\" label only gives the order: never put a number, bullet or list marker in front of any tooltip's text. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\nImage 1 tooltip: A new branch needs five servers named and given addresses. Its DNS zone holds nothing yet, only the NS record. Check the address range next.\nImage 2 tooltip: The address range is just as empty: every address is free. One playbook will fill in both.\nImage 3 tooltip: One playbook covers the whole branch. It asks Micetro for five free addresses, then this last task creates all five DNS records in a single call.\nImage 4 tooltip: Running it takes one command. Every task succeeds and one change is made. Next, see what it created in Micetro.\nImage 5 tooltip: Five new records, one per server, each with its own address, all created through the Ansible playbook automation. Check the address range next.\nImage 6 tooltip: The same five addresses are now Assigned, each with its DNS name. The rest of the range is still free. Micetro is open to REST, JSON-RPC and SOAP, and Terraform can read from it. Automate with the tools your team already uses.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "before-open-zone",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "1fb6ebd087c39ce14b6c5999437dd9cbbb3a397801494fcdb7d61e7d99a105b4",
+      "callout": "A new branch needs five servers named and given addresses. Its DNS zone holds nothing yet, only the NS record. Check the address range next."
+    },
+    {
+      "n": 2,
+      "stepId": "before-open-range",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "64325202f6c1d6b080cb9866e7c859865ef3f3a06fa4d9624dcdd3d0c7c0cc52",
+      "callout": "The address range is just as empty: every address is free. One playbook will fill in both."
+    },
+    {
+      "n": 3,
+      "stepId": "show-playbook",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "a97eab932a2037bef67bd173e5ff5a58b920ee804fdc1c43a6c5873c470593cf",
+      "callout": "One playbook covers the whole branch. It asks Micetro for five free addresses, then this last task creates all five DNS records in a single call."
+    },
+    {
+      "n": 4,
+      "stepId": "run-playbook",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "a4315248408f52016f534f9a544c2c76a1edb3b350adbb455bc225492a485b99",
+      "callout": "Running it takes one command. Every task succeeds and one change is made. Next, see what it created in Micetro."
+    },
+    {
+      "n": 5,
+      "stepId": "after-open-zone",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b65d076e397e7cf6ec351df32da9ccc1a8584b4893762b440cddc2b2b16e4a3f",
+      "callout": "Five new records, one per server, each with its own address, all created through the Ansible playbook automation. Check the address range next."
+    },
+    {
+      "n": 6,
+      "stepId": "after-open-range",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "45ca02480cb6516333e4ad02e350c3fa0517b397cf9d89f1dc008a2596134051",
+      "callout": "The same five addresses are now Assigned, each with its DNS name. The rest of the range is still free."
+    }
+  ],
+  "closing": {
+    "n": 7,
+    "stepId": "after-open-range",
+    "file": "step-06.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/api-bulk-provisioning/step-06.png",
+    "sha256": "45ca02480cb6516333e4ad02e350c3fa0517b397cf9d89f1dc008a2596134051"
+  }
+}
