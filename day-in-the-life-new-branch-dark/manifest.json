@@ -1,0 +1,236 @@
+{
+  "demo": "day-in-the-life-new-branch-dark",
+  "title": "A new branch opens: a day in the life of a network admin",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": null,
+  "prompt": "Product: BlueCat. Demo: \"A new branch opens: a day in the life of a network admin\".\nStart with one welcome step whose title is exactly \"A new branch opens: a day in the life of a network admin\" and whose text is exactly: Watch BlueCat Micetro set up a new branch in one sitting: its DNS zone and records, a DHCP scope in its Active Directory site, a reserved printer and a protected range of addresses.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n22 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each image's tooltip EXACTLY as written; do not rewrite, shorten or merge it. The \"Image N tooltip:\" label only gives the order: never put a number, bullet or list marker in front of any tooltip's text. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\nImage 1 tooltip: A new branch is opening. Before anyone arrives, its DNS and DHCP need to be ready. Start on the DNS page, where the estate's zones are managed, and open the Create menu.\nImage 2 tooltip: Name the branch zone.\nImage 3 tooltip: Open the list of servers that can host it.\nImage 4 tooltip: Review the new zone, then tick Open zone after creating so it opens straight away.\nImage 5 tooltip: Micetro asks for a change comment. A ticket number and the reason go on record with the change.\nImage 6 tooltip: The zone is created and open, still empty. Add the records the branch needs, starting with the file server.\nImage 7 tooltip: The file server record is filled in. Create it.\nImage 8 tooltip: Save the comment. The branch's DNS is done.\nImage 9 tooltip: Create menu.\nImage 10 tooltip: The branch network is entered. Move on to the DHCP server.\nImage 11 tooltip: The scope starts on the first DHCP server. Open the list to choose the one that serves this branch.\nImage 12 tooltip: The pool runs from .129 to .250. Move on to the Active Directory site.\nImage 13 tooltip: The branch already has its own site in Active Directory. Open the list.\nImage 14 tooltip: The scope has a title and a description the whole team will recognise. Move on to the summary.\nImage 15 tooltip: Review what will be created: the network, its title, the DHCP server, the address pool and the Active Directory site. Then finish.\nImage 16 tooltip: The scope is created in the branch's site, with its whole address range ready to hand out. Next, reserve one address for the printer.\nImage 17 tooltip: The printer is identified by its hardware address. Open the list of reservation methods.\nImage 18 tooltip: The reservation is filled in: the printer's name, its hardware address and a description. Create it.\nImage 19 tooltip: The printer's address is reserved: it shows as Reserved, with its hardware address. One more thing: keep the first addresses out of the pool. Open the Action menu.\nImage 20 tooltip: Keep .129 to .139 back for the gateway and switches. Add the exclusion.\nImage 21 tooltip: The excluded range now sits beside the pool, so the gateway and switch addresses are never handed out. Save to apply it to the scope.\nImage 22 tooltip: The branch is ready. One console, one sitting. The branch's DNS and DHCP are ready before the first person arrives.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "open-dns",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "e9b07131a1efe15c4ebc57751e53f95b37d58d4b415e35cffc7b9a9bf71e8eb5",
+      "callout": "A new branch is opening. Before anyone arrives, its DNS and DHCP need to be ready. Start on the DNS page, where the estate's zones are managed, and open the Create menu."
+    },
+    {
+      "n": 2,
+      "stepId": "type-zone-name",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "d273512fee7d2ed46b6d0d795fd128db7879fbb2d8c1756f744ce5b725fc512d",
+      "callout": "Name the branch zone."
+    },
+    {
+      "n": 3,
+      "stepId": "open-primary-server",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "48e342b3e2147e642e4abae57d5d7cd3dd55a858e00901720d48e5d194255700",
+      "callout": "Open the list of servers that can host it."
+    },
+    {
+      "n": 4,
+      "stepId": "next-zone-summary",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f5563315727a1f5557d859a518ab525aa2b05b2693678d067f665333b849bdea",
+      "callout": "Review the new zone, then tick Open zone after creating so it opens straight away."
+    },
+    {
+      "n": 5,
+      "stepId": "zone-comment",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "1cb58585ae864a99da9de0db0478545cf4b5e425b37bfa93d7e085b180ed82ce",
+      "callout": "Micetro asks for a change comment. A ticket number and the reason go on record with the change."
+    },
+    {
+      "n": 6,
+      "stepId": "zone-save-comment",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "fe9c77dc4416b041a386ab64f0ce20333f561c4e7ac55fe2e0caca2011708291",
+      "callout": "The zone is created and open, still empty. Add the records the branch needs, starting with the file server."
+    },
+    {
+      "n": 7,
+      "stepId": "type-record-fs01-comment",
+      "file": "step-07.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-07.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "cb9143b068375a8c16a4a4747e6ba5f1c31ad8fd5804c9917da882a2a29c51ba",
+      "callout": "The file server record is filled in. Create it."
+    },
+    {
+      "n": 8,
+      "stepId": "print01-save-comment",
+      "file": "step-08.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-08.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "00a5a8644b0ac61331088f8491fe6e60aea418d4d254636ee2a76e3a47e7b659",
+      "callout": "Save the comment. The branch's DNS is done."
+    },
+    {
+      "n": 9,
+      "stepId": "open-ipam-create",
+      "file": "step-09.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-09.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "014c5542b3e86f71e90f28c34e34c8ed50b35133f9e813784a4b232aeee0a93d",
+      "callout": "Create menu."
+    },
+    {
+      "n": 10,
+      "stepId": "type-network",
+      "file": "step-10.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-10.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "513a169a1702453428c51b9111f518117d092e7a3a7a608e4008b749360e4575",
+      "callout": "The branch network is entered. Move on to the DHCP server."
+    },
+    {
+      "n": 11,
+      "stepId": "open-dhcp-server",
+      "file": "step-11.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-11.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "a86c94473b5cd12168ed8ba06d8b9f1dbe868029a1e945210796eeb2ac096684",
+      "callout": "The scope starts on the first DHCP server. Open the list to choose the one that serves this branch."
+    },
+    {
+      "n": 12,
+      "stepId": "type-pool-end",
+      "file": "step-12.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-12.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "40254265ead8f69b6dbc8758fd575b3bbf21b0744f8cafb11649759b3df4c09d",
+      "callout": "The pool runs from .129 to .250. Move on to the Active Directory site."
+    },
+    {
+      "n": 13,
+      "stepId": "open-ad-site",
+      "file": "step-13.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-13.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "d20a0ebe0402a9722e46b0bb6c2cc1da10c3bb28fb59a2757e6e9567951454b4",
+      "callout": "The branch already has its own site in Active Directory. Open the list."
+    },
+    {
+      "n": 14,
+      "stepId": "type-description",
+      "file": "step-14.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-14.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "234c65182884efa171ae6eb8c098f6ba7406ab5cd7b3be1149f3a96474f59b1c",
+      "callout": "The scope has a title and a description the whole team will recognise. Move on to the summary."
+    },
+    {
+      "n": 15,
+      "stepId": "next-scope-summary",
+      "file": "step-15.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-15.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "e4c11df47336734ae22aae3561ec6c1e491654abb21b6f9644136d5972ee92e6",
+      "callout": "Review what will be created: the network, its title, the DHCP server, the address pool and the Active Directory site. Then finish."
+    },
+    {
+      "n": 16,
+      "stepId": "scope-save-comment",
+      "file": "step-16.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-16.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b394c8f94a5d43824d1d363b7f52ef6355f714b1a5cd6802d944e26ab6bb73eb",
+      "callout": "The scope is created in the branch's site, with its whole address range ready to hand out. Next, reserve one address for the printer."
+    },
+    {
+      "n": 17,
+      "stepId": "open-reservation-method",
+      "file": "step-17.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-17.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "9175d135f398a6fedbcc21ea86faf1afdd625f6f5aecf6dfa692c1cc16e28055",
+      "callout": "The printer is identified by its hardware address. Open the list of reservation methods."
+    },
+    {
+      "n": 18,
+      "stepId": "type-reservation-description",
+      "file": "step-18.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-18.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "ec48cc8eb95a25cd98c80ff4ab11b927b8b87386f0ff20e6bd6c4b4cd6129086",
+      "callout": "The reservation is filled in: the printer's name, its hardware address and a description. Create it."
+    },
+    {
+      "n": 19,
+      "stepId": "reservation-save-comment",
+      "file": "step-19.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-19.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "aa2398bb6f5cdb245052d556aedd5572b08dec0b7e3ccc89cc6874e2731c43ec",
+      "callout": "The printer's address is reserved: it shows as Reserved, with its hardware address. One more thing: keep the first addresses out of the pool. Open the Action menu."
+    },
+    {
+      "n": 20,
+      "stepId": "type-exclusion-to",
+      "file": "step-20.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-20.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "7ae11e8835018d486c0c3c02dff095fad9b42787b44fb0ba24ca0c4dd80fe124",
+      "callout": "Keep .129 to .139 back for the gateway and switches. Add the exclusion."
+    },
+    {
+      "n": 21,
+      "stepId": "confirm-exclusion",
+      "file": "step-21.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-21.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "1c35a3cb9c373df1b141685e70bf5b0392b7566abaff3e7cf7b56d412ed5822b",
+      "callout": "The excluded range now sits beside the pool, so the gateway and switch addresses are never handed out. Save to apply it to the scope."
+    },
+    {
+      "n": 22,
+      "stepId": "park-mouse",
+      "file": "step-22.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-22.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2380eaa3acfbb3bff662f43b7e7cbd2ee755bb29a26397b697d01e6b8185c324",
+      "callout": "The branch is ready."
+    }
+  ],
+  "closing": {
+    "n": 23,
+    "stepId": "park-mouse",
+    "file": "step-22.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-new-branch-dark/step-22.png",
+    "sha256": "2380eaa3acfbb3bff662f43b7e7cbd2ee755bb29a26397b697d01e6b8185c324"
+  }
+}
