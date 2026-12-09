@@ -1,0 +1,196 @@
+{
+  "demo": "day-in-the-life-estate-dark",
+  "title": "Find, check and report on your DNS and IP space from one console. A day in the life of a network admin",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": null,
+  "prompt": "Product: BlueCat. Demo: \"Find, check and report on your DNS and IP space from one console. A day in the life of a network admin\".\nStart with one welcome step whose title is exactly \"Find, check and report on your DNS and IP space from one console. A day in the life of a network admin\" and whose text is exactly: Watch BlueCat Micetro save a search of cloud-hosted DNS zones, find the networks that are nearly full, and turn that check into a report that runs every week.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n18 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each image's tooltip EXACTLY as written; do not rewrite, shorten or merge it. The \"Image N tooltip:\" label only gives the order: never put a number, bullet or list marker in front of any tooltip's text. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\nImage 1 tooltip: A manager asks which of your DNS zones are hosted in the cloud. Rather than scroll the list each time, save the search once. Open the Folders list.\nImage 2 tooltip: Choose Create smart folder. A smart folder is a saved search that keeps itself up to date.\nImage 3 tooltip: The folder is named and filtered. Create it.\nImage 4 tooltip: A ticket number and the reason go on record with the change. Save the comment.\nImage 5 tooltip: Only the zones that match are listed, and the list keeps itself up to date as zones are added or removed.\nImage 6 tooltip: Now the address space. Each DHCP scope shows the AD site it belongs to and how full it is. Open Highly utilized, a ready-made view of the scopes that are nearly full.\nImage 7 tooltip: These networks are nearly full, and all of them sit in the same AD site. Select one.\nImage 8 tooltip: The inspector shows its title, AD site, address pool and exclusions without leaving the page. To get this check every week without anyone remembering it, go to Reports.\nImage 9 tooltip: Reports can be built from DNS, DHCP and IP address data. Select Create.\nImage 10 tooltip: Choose IP ranges.\nImage 11 tooltip: Choose Utilization.\nImage 12 tooltip: Choose greater than.\nImage 13 tooltip: The report will list every range that is more than 90 percent full. Move on to the columns.\nImage 14 tooltip: The title and description are filled in. Finish to save the report.\nImage 15 tooltip: Micetro offers to schedule it straight away. Switch the schedule on.\nImage 16 tooltip: The report runs every 7 days, which is weekly. Keep only the last few results so old ones do not pile up.\nImage 17 tooltip: Record the change with its ticket number. Save the comment.\nImage 18 tooltip: The weekly check is in place. Every change made here, the folder, the report and its schedule, is recorded in the Central Audit Trail. Find it once, check it in a minute, and have the report arrive by itself every week.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "open-dns",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "e9b07131a1efe15c4ebc57751e53f95b37d58d4b415e35cffc7b9a9bf71e8eb5",
+      "callout": "A manager asks which of your DNS zones are hosted in the cloud. Rather than scroll the list each time, save the search once. Open the Folders list."
+    },
+    {
+      "n": 2,
+      "stepId": "open-folder-menu",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f0c63bdd59d00a3c9ac3cfcd0f58f2fa615d57a180e44febb3297263116a3a4e",
+      "callout": "Choose Create smart folder. A smart folder is a saved search that keeps itself up to date."
+    },
+    {
+      "n": 3,
+      "stepId": "type-folder-filter",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f26a1c60d6f6199a055ae7daa52442c75a2123d393a1407c3a10ec78302efc10",
+      "callout": "The folder is named and filtered. Create it."
+    },
+    {
+      "n": 4,
+      "stepId": "folder-comment",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "9957acb6c4d939114f8ec6d42d62fae6930b5384da26da22abf2652f9cfbe56a",
+      "callout": "A ticket number and the reason go on record with the change. Save the comment."
+    },
+    {
+      "n": 5,
+      "stepId": "open-new-folder",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "22fedcdb892de2a7a7b66fd2e4f3f3681e8e28b02d8890bdc1b378b7452a8a81",
+      "callout": "Only the zones that match are listed, and the list keeps itself up to date as zones are added or removed."
+    },
+    {
+      "n": 6,
+      "stepId": "show-dhcp-scopes",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "5053387507215c2d788a1f1f35159f3b81504ecbb711e869c965961a03dffc75",
+      "callout": "Now the address space. Each DHCP scope shows the AD site it belongs to and how full it is. Open Highly utilized, a ready-made view of the scopes that are nearly full."
+    },
+    {
+      "n": 7,
+      "stepId": "open-highly-utilized",
+      "file": "step-07.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-07.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "431850654254b21e06433a29fe9b52cc8a71ba96aafcd8e46cbb4b02f6fdad0d",
+      "callout": "These networks are nearly full, and all of them sit in the same AD site. Select one."
+    },
+    {
+      "n": 8,
+      "stepId": "select-scope",
+      "file": "step-08.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-08.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2fcf625db0b53f82c46d4520f962c87db9fbba5a2da06accccb46e567ad0d3d6",
+      "callout": "The inspector shows its title, AD site, address pool and exclusions without leaving the page. To get this check every week without anyone remembering it, go to Reports."
+    },
+    {
+      "n": 9,
+      "stepId": "open-reports",
+      "file": "step-09.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-09.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "4401586c5de2aef4e4a8a401d11833d83a1bfff21846044e12b3c8cd29e36be5",
+      "callout": "Reports can be built from DNS, DHCP and IP address data. Select Create."
+    },
+    {
+      "n": 10,
+      "stepId": "hover-source-option",
+      "file": "step-10.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-10.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2d569de1b361619bae10aa6859a400a3edac676f708f100911bcdfba4a68f3c5",
+      "callout": "Choose IP ranges."
+    },
+    {
+      "n": 11,
+      "stepId": "hover-rule-field-option",
+      "file": "step-11.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-11.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "bfb52486889914b1ecbaec955a3f029480342d75143f7a262c2cbfe73c7684d9",
+      "callout": "Choose Utilization."
+    },
+    {
+      "n": 12,
+      "stepId": "hover-rule-operator-option",
+      "file": "step-12.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-12.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "9f9b7fcd71dbc15e102997c12cce12ed5216a9379cfad2a06320443b70aa7b34",
+      "callout": "Choose greater than."
+    },
+    {
+      "n": 13,
+      "stepId": "type-rule-value",
+      "file": "step-13.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-13.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "9524d58e8299c2ae8a51045a55a0977fe7c4f7125fec08d180c85b9ff9ba266c",
+      "callout": "The report will list every range that is more than 90 percent full. Move on to the columns."
+    },
+    {
+      "n": 14,
+      "stepId": "type-report-description",
+      "file": "step-14.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-14.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2c84bd83df93cc2557d79d5fbf4b55103d04b7e181330b7aeab8dfcc033486cc",
+      "callout": "The title and description are filled in. Finish to save the report."
+    },
+    {
+      "n": 15,
+      "stepId": "finish-report",
+      "file": "step-15.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-15.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "450786a794fd01dfe256235c67459d20bb5d9700ba7f0842a7d70b2354dce718",
+      "callout": "Micetro offers to schedule it straight away. Switch the schedule on."
+    },
+    {
+      "n": 16,
+      "stepId": "schedule-enabled",
+      "file": "step-16.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-16.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "da65e5d595e0f9f381bb651fc5b63a4c4b9d1aa28413ec6e895b8df7918fb662",
+      "callout": "The report runs every 7 days, which is weekly. Keep only the last few results so old ones do not pile up."
+    },
+    {
+      "n": 17,
+      "stepId": "schedule-comment",
+      "file": "step-17.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-17.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "d89329d45795b75485d55b9dcbe6eb1fc35de695c24f5eeb20bf8ddba9ca3861",
+      "callout": "Record the change with its ticket number. Save the comment."
+    },
+    {
+      "n": 18,
+      "stepId": "park-reports",
+      "file": "step-18.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-18.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f4c3d43bd980e28e02ac76b39a141f2fd5b4fbdab887d7ed54eeb731d53743a7",
+      "callout": "The weekly check is in place. Every change made here, the folder, the report and its schedule, is recorded in the Central Audit Trail."
+    }
+  ],
+  "closing": {
+    "n": 19,
+    "stepId": "park-reports",
+    "file": "step-18.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-estate-dark/step-18.png",
+    "sha256": "f4c3d43bd980e28e02ac76b39a141f2fd5b4fbdab887d7ed54eeb731d53743a7"
+  }
+}
