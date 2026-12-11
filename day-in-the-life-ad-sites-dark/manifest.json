@@ -1,0 +1,236 @@
+{
+  "demo": "day-in-the-life-ad-sites-dark",
+  "title": "Put a subnet in the right AD site and keep your domain controllers in order. A day in the life of a Microsoft admin",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": null,
+  "prompt": "Product: BlueCat. Demo: \"Put a subnet in the right AD site and keep your domain controllers in order. A day in the life of a Microsoft admin\".\nStart with one welcome step whose title is exactly \"Put a subnet in the right AD site and keep your domain controllers in order. A day in the life of a Microsoft admin\" and whose text is exactly: Watch BlueCat Micetro find a new office network filed under the wrong Active Directory site, move it, check the result from both sides, and set which domain controller Micetro uses first.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n22 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each image's tooltip EXACTLY as written; do not rewrite, shorten or merge it. The \"Image N tooltip:\" label only gives the order: never put a number, bullet or list marker in front of any tooltip's text. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\nImage 1 tooltip: A new office opened in Dallas and its Wi-Fi network was set up. Your Active Directory sites are listed here, grouped by forest. Select Denver to see which networks belong to it.\nImage 2 tooltip: Denver's networks include 10.250.249.0/24. Open the Networks page to see what that network is.\nImage 3 tooltip: Open DHCP scopes.\nImage 4 tooltip: DHCP scopes list the AD site a network is filed under and the server that hands out its addresses. Look the new network up by its range.\nImage 5 tooltip: There it is: Dallas Annex Wi-Fi, filed under Denver. Select it.\nImage 6 tooltip: Its AD site reads Denver, but this is the Dallas annex. Open the Action menu.\nImage 7 tooltip: Choose Set AD site.\nImage 8 tooltip: The dialog has one field, the AD site. Open the list and pick the right one.\nImage 9 tooltip: Choose Dallas, where the office is.\nImage 10 tooltip: Dallas is chosen. Save.\nImage 11 tooltip: A ticket number and the reason go on record with the change. Save the comment.\nImage 12 tooltip: The scope now reads Dallas. Check it from the other side: open AD sites.\nImage 13 tooltip: Select Dallas.\nImage 14 tooltip: The Dallas site now lists 10.250.249.0/24. Next, the domain controllers behind your DNS zones. Open DNS.\nImage 15 tooltip: Open AD integrated.\nImage 16 tooltip: AD-integrated zones are stored on your domain controllers. Select one.\nImage 17 tooltip: Open the Action menu.\nImage 18 tooltip: Choose Edit preferred servers.\nImage 19 tooltip: Micetro opens the zone from the first server in this list and uses the next one if the first is unavailable. The Dallas annex is served by DLG-DC02, so move it to the top.\nImage 20 tooltip: DLG-DC02 is now first. Save.\nImage 21 tooltip: Add a ticket number and the reason, then save the comment.\nImage 22 tooltip: The order is saved, and the ticket number goes on record with the change. Fix a site mistake in a few clicks, see it land everywhere, and keep every change on record.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "open-ad-sites",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "3f1b38cab08f70c70a4e40949287e9bcda194b87e2007573160f4e8237828f09",
+      "callout": "A new office opened in Dallas and its Wi-Fi network was set up. Your Active Directory sites are listed here, grouped by forest. Select Denver to see which networks belong to it."
+    },
+    {
+      "n": 2,
+      "stepId": "select-denver",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f98973afe72b4cc1d953d849af68a4d5540e2f199b73322cbc444f4dfb9106d8",
+      "callout": "Denver's networks include 10.250.249.0/24. Open the Networks page to see what that network is."
+    },
+    {
+      "n": 3,
+      "stepId": "open-networks",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "aa4b9aadaa3d0f469a26ff00d693c02884dce5eb5fff08e1834593d1d7af9aed",
+      "callout": "Open DHCP scopes."
+    },
+    {
+      "n": 4,
+      "stepId": "open-dhcp-scopes",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2164b732603ab3f6a776f3fe38030b64315b038e4fc78528f09bb9737006d09a",
+      "callout": "DHCP scopes list the AD site a network is filed under and the server that hands out its addresses. Look the new network up by its range."
+    },
+    {
+      "n": 5,
+      "stepId": "filter-scope",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "373055786948b7d4b6be9c1c5c762579b5a368ba40bfea9a33ce1a4800322272",
+      "callout": "There it is: Dallas Annex Wi-Fi, filed under Denver. Select it."
+    },
+    {
+      "n": 6,
+      "stepId": "select-scope",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "ec2f5bc5ba0ff4dafe49c12b76249063d1a2daf95235b09b77ff8532fd751332",
+      "callout": "Its AD site reads Denver, but this is the Dallas annex. Open the Action menu."
+    },
+    {
+      "n": 7,
+      "stepId": "hover-set-ad-site",
+      "file": "step-07.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-07.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "8001fb48136e31d73747f385b885ab0e8c3c75f47d1e7bd6db02f8aff161accc",
+      "callout": "Choose Set AD site."
+    },
+    {
+      "n": 8,
+      "stepId": "choose-set-ad-site",
+      "file": "step-08.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-08.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "d31e72997711bc840eeaafd36e4c2e08c3a45539267388ec7dff32108ee9eafe",
+      "callout": "The dialog has one field, the AD site. Open the list and pick the right one."
+    },
+    {
+      "n": 9,
+      "stepId": "hover-dallas",
+      "file": "step-09.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-09.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b1a99b9d35294bddfa6061e5666068b166a4f8072cecc6486092f7a61c9b3569",
+      "callout": "Choose Dallas, where the office is."
+    },
+    {
+      "n": 10,
+      "stepId": "pick-dallas",
+      "file": "step-10.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-10.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "4b54804958ef3cc54cc13f39aa0f0b3005f30cf723c82d200deebbc18bf4c4da",
+      "callout": "Dallas is chosen. Save."
+    },
+    {
+      "n": 11,
+      "stepId": "site-comment",
+      "file": "step-11.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-11.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "89155df34133ec5e6c84c23868a3f6fbbc6be3fa5f952a9c84dfba7611851465",
+      "callout": "A ticket number and the reason go on record with the change. Save the comment."
+    },
+    {
+      "n": 12,
+      "stepId": "save-site-comment",
+      "file": "step-12.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-12.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "7d3dd3063640febc4bb040e93bb0479cef34a3585b2cfe4dc28daa5bc5ff843f",
+      "callout": "The scope now reads Dallas. Check it from the other side: open AD sites."
+    },
+    {
+      "n": 13,
+      "stepId": "open-ad-sites-tab",
+      "file": "step-13.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-13.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "1269694c2c86ac4b9c2634d9538837e9b9aae9ff68bdf7f8fc7cb9a11770defb",
+      "callout": "Select Dallas."
+    },
+    {
+      "n": 14,
+      "stepId": "select-dallas",
+      "file": "step-14.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-14.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "21b8ca827ff08d4ef5dd202636fbdbb936d8f21e1bdc935340d32ada9a306b32",
+      "callout": "The Dallas site now lists 10.250.249.0/24. Next, the domain controllers behind your DNS zones. Open DNS."
+    },
+    {
+      "n": 15,
+      "stepId": "open-dns",
+      "file": "step-15.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-15.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "c919c9ec976256e4bcc3683e5fb9832a0b9fd4e838f64d31f0edb8d951e3ed70",
+      "callout": "Open AD integrated."
+    },
+    {
+      "n": 16,
+      "stepId": "open-ad-integrated",
+      "file": "step-16.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-16.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "21099e983ca746a9551b50d74c59119e75b7bdd705273932b143c00d2679ec83",
+      "callout": "AD-integrated zones are stored on your domain controllers. Select one."
+    },
+    {
+      "n": 17,
+      "stepId": "select-zone",
+      "file": "step-17.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-17.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "6cc714668494043d0d14304a3254b07d1ccda8544364aae8e95118ff21eb0051",
+      "callout": "Open the Action menu."
+    },
+    {
+      "n": 18,
+      "stepId": "hover-edit-preferred",
+      "file": "step-18.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-18.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "b19465cb6f5ed4582be8c87fae4937c7e0136f9bcae63a452da6d8b34943798e",
+      "callout": "Choose Edit preferred servers."
+    },
+    {
+      "n": 19,
+      "stepId": "dismiss-tip",
+      "file": "step-19.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-19.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "e91ef5620466fd4b9f69883c44fc93d9e03c94e29c5e502a760843eb75ac9785",
+      "callout": "Micetro opens the zone from the first server in this list and uses the next one if the first is unavailable. The Dallas annex is served by DLG-DC02, so move it to the top."
+    },
+    {
+      "n": 20,
+      "stepId": "drop-dc02",
+      "file": "step-20.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-20.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "09d8c5d8791aae024b68a39d11868c3dfc43f191e61dcec3faa5b143cbf75230",
+      "callout": "DLG-DC02 is now first. Save."
+    },
+    {
+      "n": 21,
+      "stepId": "preferred-comment",
+      "file": "step-21.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-21.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "5c3b712acb799339bbcc6dfa770741e4589c2d2714d17bb89b602307553e870e",
+      "callout": "Add a ticket number and the reason, then save the comment."
+    },
+    {
+      "n": 22,
+      "stepId": "save-preferred-comment",
+      "file": "step-22.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-22.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "cb8b7b8fe3e250ec351a166be4aae55a680f56544f0a15b0ba856bb13e782e80",
+      "callout": "The order is saved, and the ticket number goes on record with the change."
+    }
+  ],
+  "closing": {
+    "n": 23,
+    "stepId": "save-preferred-comment",
+    "file": "step-22.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/day-in-the-life-ad-sites-dark/step-22.png",
+    "sha256": "cb8b7b8fe3e250ec351a166be4aae55a680f56544f0a15b0ba856bb13e782e80"
+  }
+}
