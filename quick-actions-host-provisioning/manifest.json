@@ -12,7 +12,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-01.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "1a738e7b7faf4705521f7998c22a21edd11f090a50fb0b54a9a2090fc81654e9",
+      "sha256": "073a6439e4e85679e95f0e185060516240ffe6dcfeda9b5013329c58e38b1fb7",
       "callout": "A new application server needs a name, an address and a reverse record. Quick actions starts it from any page. Open it."
     },
     {
@@ -22,7 +22,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-02.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "ba748bddcf3c5fd75083765304e85b58b28a1b96283e9b702e04f22ebcbedcf4",
+      "sha256": "5dea5b0aafa74eb8b5a3d2000b1aec222a302c8be8c2988149a754af4a431f3f",
       "callout": "Quick actions lists the everyday tasks. Choose Add host record."
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-03.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "cc2ad45806d5f9a02b5d8f1dbaa746f8ea89707927ca7eb75b203c3129602532",
+      "sha256": "46dbf148ceb91fdbc6bfd3e1afa28f3efd25d649ef7f2e841bb19be0d3c5d462",
       "callout": "The zone and name are set. Reverse record is already ticked, so the reverse entry is created with the host. Next, the address."
     },
     {
@@ -42,7 +42,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-04.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "0932e6c1cfcdc6117c5386d481a842a5dfff8dcc58e4cba9277c1dee26f1b9a8",
+      "sha256": "4a6c65866f4f9ffa78d99bf8e02eadf83ee9e0f5be7be80332f904d839b7987f",
       "callout": "The address is added to the host. The application team also wants a friendly name, so open Alias records."
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-05.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "2e1817bacab8f33bb1c10446249d13663db3b2958bff01a43c76f6904c4bfaa2",
+      "sha256": "41a897105570472c0b629b367fb736084a3f6dff6d7695ac2e6ac67e8c5596c1",
       "callout": "The alias is added in the same dialog. Last, record why."
     },
     {
@@ -62,7 +62,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-06.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "5ada3cd61cb4136e484f18cfcf3d0a9972dcf57be30f8841761f8b0bbd29fc3b",
+      "sha256": "97f95541ffc3384b03dff8fbfce5eaab3a930116a43e2809b8b5f9ae23608d13",
       "callout": "The change comment carries the ticket number and the reason. Create everything at once."
     },
     {
@@ -72,7 +72,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-07.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "62c1ec3feef08280526ae84ac4ad0fbbbe21ac57e10be99bacfbd23450b6cda4",
+      "sha256": "2df87262a3f3be597dd9a91099a756c830c24483a6ed7a7f31a1d12a92b1042f",
       "callout": "One dialog made the host record and its alias. The alias points at the host, and the host holds the address."
     },
     {
@@ -82,7 +82,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-08.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "f8ec21036b46fd844634d829fa9517ea8b3d93b1bd7213e0511d454b1e08d740",
+      "sha256": "88fa9982eca44cb42c80cc5c68a9b6c06ed67ac2ab9e5b8c84f14c042d57bceb",
       "callout": "The address is assigned in the network, with the host name beside it. Quick actions also assigns an address on its own."
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-09.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "20aa7a168644dfeb9c6bc743675a340e117f3cbad0460dd786705fa532c8304b",
+      "sha256": "d46a1aa097f8be57899ac82888b01eb13b3f5c33884fcd260e9795b69373d335",
       "callout": "Choose Assign static IPv4 address."
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-10.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "620863ebedba33664a739e9968d430fb43147814546d21a42f0f673f3ef029aa",
+      "sha256": "5390cca97f9293e245f90f0b61d86ed4a3363b64e60c0a3c8bc0a51c00069b88",
       "callout": "Once the network is chosen, the first free address fills in. Add the host name and create it."
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-11.png",
       "width": 2880,
       "height": 1800,
-      "sha256": "83622c17a0878135e89daa7bef8a23a10acc071315f59e778955aa1880be221d",
+      "sha256": "4aceadb6adb9e1ddbba1e86dad98f8325e24160ce6a112c7d7dcebff007c6e8e",
       "callout": "The second host takes the first free address in the network. Two tasks, no hunting through trees."
     }
   ],
@@ -121,6 +121,6 @@
     "stepId": "30-assign-create",
     "file": "step-11.png",
     "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-11.png",
-    "sha256": "83622c17a0878135e89daa7bef8a23a10acc071315f59e778955aa1880be221d"
+    "sha256": "4aceadb6adb9e1ddbba1e86dad98f8325e24160ce6a112c7d7dcebff007c6e8e"
   }
 }
