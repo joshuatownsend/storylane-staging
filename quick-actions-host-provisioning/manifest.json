@@ -1,0 +1,126 @@
+{
+  "demo": "quick-actions-host-provisioning",
+  "title": "Provision a Host in One Step with Quick Actions",
+  "repo": "joshuatownsend/storylane-staging",
+  "cta": null,
+  "prompt": "Product: BlueCat. Demo: \"Provision a Host in One Step with Quick Actions\".\nStart with one welcome step whose title is exactly \"Provision a Host in One Step with Quick Actions\" and whose text is exactly: Watch BlueCat Integrity create a host record, its alias and its reverse record from one dialog, then assign the next free address in a network, without leaving the page you are on.\nAudience: network and DNS engineers and IT leaders evaluating the product. Tone: concise, confident, practical, no hype.\n11 screenshots, keep this order, one tooltip per image, calling out the highlighted UI element. Use the text of each image's tooltip EXACTLY as written; do not rewrite, shorten or merge it. The \"Image N tooltip:\" label only gives the order: never put a number, bullet or list marker in front of any tooltip's text. Do not add a closing step or a closing message after the last screenshot; its own tooltip is the end.\nImage 1 tooltip: A new application server needs a name, an address and a reverse record. Quick actions starts it from any page. Open it.\nImage 2 tooltip: Quick actions lists the everyday tasks. Choose Add host record.\nImage 3 tooltip: The zone and name are set. Reverse record is already ticked, so the reverse entry is created with the host. Next, the address.\nImage 4 tooltip: The address is added to the host. The application team also wants a friendly name, so open Alias records.\nImage 5 tooltip: The alias is added in the same dialog. Last, record why.\nImage 6 tooltip: The change comment carries the ticket number and the reason. Create everything at once.\nImage 7 tooltip: One dialog made the host record and its alias. The alias points at the host, and the host holds the address.\nImage 8 tooltip: The address is assigned in the network, with the host name beside it. Quick actions also assigns an address on its own.\nImage 9 tooltip: Choose Assign static IPv4 address.\nImage 10 tooltip: Once the network is chosen, the first free address fills in. Add the host name and create it.\nImage 11 tooltip: The second host takes the first free address in the network. Two tasks, no hunting through trees. Everyday tasks in a few clicks, from any page.",
+  "steps": [
+    {
+      "n": 1,
+      "stepId": "01-open-network",
+      "file": "step-01.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-01.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "1a738e7b7faf4705521f7998c22a21edd11f090a50fb0b54a9a2090fc81654e9",
+      "callout": "A new application server needs a name, an address and a reverse record. Quick actions starts it from any page. Open it."
+    },
+    {
+      "n": 2,
+      "stepId": "03-hover-add-host",
+      "file": "step-02.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-02.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "ba748bddcf3c5fd75083765304e85b58b28a1b96283e9b702e04f22ebcbedcf4",
+      "callout": "Quick actions lists the everyday tasks. Choose Add host record."
+    },
+    {
+      "n": 3,
+      "stepId": "09-name-fill",
+      "file": "step-03.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-03.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "cc2ad45806d5f9a02b5d8f1dbaa746f8ea89707927ca7eb75b203c3129602532",
+      "callout": "The zone and name are set. Reverse record is already ticked, so the reverse entry is created with the host. Next, the address."
+    },
+    {
+      "n": 4,
+      "stepId": "12-address-add",
+      "file": "step-04.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-04.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "0932e6c1cfcdc6117c5386d481a842a5dfff8dcc58e4cba9277c1dee26f1b9a8",
+      "callout": "The address is added to the host. The application team also wants a friendly name, so open Alias records."
+    },
+    {
+      "n": 5,
+      "stepId": "15-alias-add",
+      "file": "step-05.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-05.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "2e1817bacab8f33bb1c10446249d13663db3b2958bff01a43c76f6904c4bfaa2",
+      "callout": "The alias is added in the same dialog. Last, record why."
+    },
+    {
+      "n": 6,
+      "stepId": "17-comment-fill",
+      "file": "step-06.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-06.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "5ada3cd61cb4136e484f18cfcf3d0a9972dcf57be30f8841761f8b0bbd29fc3b",
+      "callout": "The change comment carries the ticket number and the reason. Create everything at once."
+    },
+    {
+      "n": 7,
+      "stepId": "20-open-apps",
+      "file": "step-07.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-07.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "62c1ec3feef08280526ae84ac4ad0fbbbe21ac57e10be99bacfbd23450b6cda4",
+      "callout": "One dialog made the host record and its alias. The alias points at the host, and the host holds the address."
+    },
+    {
+      "n": 8,
+      "stepId": "22-open-app-network",
+      "file": "step-08.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-08.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "f8ec21036b46fd844634d829fa9517ea8b3d93b1bd7213e0511d454b1e08d740",
+      "callout": "The address is assigned in the network, with the host name beside it. Quick actions also assigns an address on its own."
+    },
+    {
+      "n": 9,
+      "stepId": "24-hover-assign-static",
+      "file": "step-09.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-09.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "20aa7a168644dfeb9c6bc743675a340e117f3cbad0460dd786705fa532c8304b",
+      "callout": "Choose Assign static IPv4 address."
+    },
+    {
+      "n": 10,
+      "stepId": "29-assign-hostname",
+      "file": "step-10.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-10.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "620863ebedba33664a739e9968d430fb43147814546d21a42f0f673f3ef029aa",
+      "callout": "Once the network is chosen, the first free address fills in. Add the host name and create it."
+    },
+    {
+      "n": 11,
+      "stepId": "30-assign-create",
+      "file": "step-11.png",
+      "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-11.png",
+      "width": 2880,
+      "height": 1800,
+      "sha256": "83622c17a0878135e89daa7bef8a23a10acc071315f59e778955aa1880be221d",
+      "callout": "The second host takes the first free address in the network. Two tasks, no hunting through trees."
+    }
+  ],
+  "closing": {
+    "n": 12,
+    "stepId": "30-assign-create",
+    "file": "step-11.png",
+    "url": "https://raw.githubusercontent.com/joshuatownsend/storylane-staging/main/quick-actions-host-provisioning/step-11.png",
+    "sha256": "83622c17a0878135e89daa7bef8a23a10acc071315f59e778955aa1880be221d"
+  }
+}
